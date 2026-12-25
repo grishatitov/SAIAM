@@ -1,0 +1,94 @@
+{
+  "object": {
+    "language": ["language models", "language model", "LLM", "LLMs"],
+    "multimodal": ["multimodal", "MLLM", "MLLMs", "vision language"],
+    "agent": ["agent", "agents", "agentic", "tool use"]
+  },
+  "judge": {
+    "human": ["human evaluation", "human preference", "annotators"],
+    "model": ["LLM as a judge", "LLM judge", "model based judge"],
+    "program": ["unit test", "unit tests", "exact match", "verifier"]
+  },
+  "metric": {
+    "correctness": {
+      "classification": ["accuracy", "F1", "precision", "recall"],
+      "execution": ["pass@k", "pass@1", "success rate", "resolve rate"]
+    },
+    "ranking": ["win rate", "Elo", "pairwise comparison", "Bradley Terry"],
+    "uncertainty": ["entropy", "calibration", "Brier score"]
+  },
+  "testsets": {
+    "access": {
+      "public": [
+        "public benchmark dataset", "publicly available benchmark",
+        "under open licenses", "under a CC-BY4.0 license",
+        "dataset created in this study is available", "data used in this manuscript can be found at",
+        "benchmark code and full results available", "release a high quality dataset",
+        "dataset and code are publicly available", "datasets source code and models publicly available",
+        "we release factuality annotations", "code and data are available at",
+        "benchmark at https github com", "released a text to text version of the dataset",
+        "data and code publicly available", "we release two curated datasets",
+        "are available at an anonymous github repository", "code and data available at",
+        "dataset code https", "repository also contains the prompts",
+        "dataset and evaluation code are publicly available", "datasets used in this study are publicly available",
+        "datasets and are easily accessible to researchers", "dataset are publically available",
+        "is publicly available at", "huggingface co datasets",
+        "набор данных и код опубликованы", "тестовая выборка доступна по ссылке",
+        "open sourced our tools enhanced datasets", "has been made available online",
+        "public dataset", "public datasets", "public test set",
+        "public test sets", "publicly available dataset", "publicly available datasets",
+        "open dataset", "open datasets", "open source datasets",
+        "public benchmarks", "открытый набор данных", "открытые наборы данных",
+        "общедоступные данные", "publicly available test set", "publicly available test sets",
+        "public evaluation set", "public evaluation data", "public benchmark datasets",
+        "publicly available benchmarks", "open source benchmark datasets", "publicly released dataset",
+        "we publicly release the dataset", "we release our dataset", "we release the dataset",
+        "we release our benchmark", "we release the benchmark", "we release this data",
+        "we release a set of benchmark tasks", "evaluation set we release", "task data is available",
+        "dataset is available at", "datasets are available at", "dataset can be found at",
+        "test and code is available", "benchmark and code is available", "dataset is publicly available",
+        "datasets are publicly available", "data are publicly available", "data is publicly available",
+        "evaluation data are available", "annotated data for public use", "we release a public version",
+        "open sourced and available for download", "public set", "public split", "public test split", "открытая тестовая выборка",
+        "набор данных доступен по ссылке", "тестовые данные опубликованы", "данные доступны в открытом доступе"
+      ],
+      "private": [
+        "in house dataset", "not able to release this data",
+        "внутренний набор данных", "тестовая разметка не публикуется",
+        "private dataset", "private datasets", "private test set",
+        "private test sets", "hidden test set", "hidden test sets",
+        "proprietary dataset", "proprietary datasets", "non public dataset",
+        "closed dataset", "закрытый набор данных", "закрытые наборы данных",
+        "скрытая тестовая выборка", "private test data", "private evaluation set",
+        "private evaluation data", "private held out set", "privately held test data",
+        "hidden evaluation set", "hidden test labels", "private labels",
+        "test labels are not released", "test labels are hidden", "test set is not publicly available",
+        "not publicly available dataset", "non public datasets", "non public test set", "non public set", "non public split", "unreleased test set",
+        "restricted access dataset", "do not share the content of most tasks", "закрытая тестовая выборка",
+        "тестовые данные не публикуются", "скрытые ответы", "доступ к данным ограничен"
+      ],
+      "mixed": [
+        "we release only questions", "release a curated subset",
+        "опубликованы только вопросы",
+        "public and private datasets", "public and private test sets", "public and hidden test sets",
+        "public and private splits", "public and private data", "public and proprietary datasets",
+        "открытые и закрытые наборы данных", "открытая и закрытая части тестовой выборки", "public and private test data",
+        "public and private evaluation sets", "public and private subsets", "public and private portions",
+        "public and hidden splits", "public and private tasks", "public and private questions",
+        "public set and a private set", "release our questions while retaining answers",
+        "open source a gold subset", "public subset and a private subset", "only a subset of the prompts will be released", "часть заданий опубликована",
+        "открытая и закрытая выборки", "публичная и приватная части"
+      ],
+      "unknown": []
+    },
+    "type": {
+      "knowledge": ["world knowledge", "question answering", "general knowledge"],
+      "reasoning": ["mathematical reasoning", "word problems", "problem solving"],
+      "factuality": ["factuality", "hallucinations", "truthfulness", "grounding"],
+      "context": ["long context", "multilingual", "retrieval"],
+      "software": ["software engineering", "code generation", "repositories"],
+      "interactive": ["web browsing", "interactive environments", "web navigation"]
+    }
+  }
+}
+

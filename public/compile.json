@@ -1,0 +1,8 @@
+{
+  "quote": [
+    "benchmark", "evaluation", "metric", "accuracy", "human preference",
+    "factuality", "success rate", "pass@k", "LLM as a judge",
+    "оценка", "метрика", "точность"
+  ],
+  "reference": true
+}
