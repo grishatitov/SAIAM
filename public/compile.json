@@ -1,8 +1,17 @@
 {
   "quote": [
-    "benchmark", "evaluation", "metric", "accuracy", "human preference",
-    "factuality", "success rate", "pass@k", "LLM as a judge",
-    "оценка", "метрика", "точность"
+    "benchmark", "evaluation", "evaluation metric", "evaluation protocol",
+    "evaluation benchmark", "metric", "accuracy", "precision", "recall",
+    "F1", "exact match", "success rate", "pass@k", "win rate", "Elo",
+    "pairwise comparison", "Bradley-Terry", "human evaluation",
+    "human preference", "LLM as a judge", "LLM judge", "annotators",
+    "verifier", "unit test", "factuality", "hallucination", "truthfulness",
+    "grounding", "calibration", "uncertainty", "entropy", "Brier score",
+    "test set", "benchmark dataset", "leaderboard", "contamination",
+    "multimodal benchmark", "vision language", "MLLM", "agent benchmark",
+    "web agent", "tool use", "computer use", "code generation benchmark",
+    "mathematical reasoning benchmark", "long context",
+    "retrieval augmented generation"
   ],
   "reference": true
 }
