@@ -43,7 +43,7 @@ python -m unittest
 
 | Этап | Команда Python | Обработка и результат |
 |---|---|---|
-| 1. Метаданные | `python src/main.py metadata` | Поиск по [search.json](public/search.json), удаление повторов по DOI или заголовку, проверка заголовка и аннотации. Карточки в `data/search/metadata`. |
+| 1. Метаданные | `python src/main.py metadata` | Поиск по [search.json](public/search.json), удаление повторов по DOI или заголовку, проверка заголовка и аннотации (ключевые слова `keys` и минус-слова `minus`). Карточки в `data/search/metadata`. |
 | 2. Полные тексты | `python src/main.py fulltext` | Загрузка PDF, проверка ключевых слов в основном тексте, удаление повторов. PDF в `data/search/fulltext`. |
 | 3. Кодирование | `python src/main.py compile` | По [compile.json](public/compile.json) выбираются цитаты и формируются библиографические записи. TXT в `data/compile/quote` и `data/compile/reference`. |
 | 4. Группировка | `python src/main.py cluster` | Распределение по ключевым словам из [cluster.json](public/cluster.json) и кластеризация текстов. CSV в `data/cluster`. |
