@@ -36,9 +36,9 @@ class Fulltext:
     def retrieve(self, paper):
         path = SEARCH / "fulltext" / paper["source"] / (paper["id"] + ".pdf")
         path.parent.mkdir(parents=True, exist_ok=True)
-        if path.exists() and paper.get("size") == path.stat().st_size:
+        if path.exists():
             try:
-                return PDF.text(path.read_bytes()), paper["retrieval"]
+                return PDF.text(path.read_bytes()), paper.get("retrieval", "")
             except (ValueError, RuntimeError, pymupdf.FileDataError):
                 pass
         reason = "no_url"

@@ -6,12 +6,11 @@ from .base import Source
 from .crossref import Crossref
 from .europepmc import EuropePMC
 from .openalex import OpenAlex
-from .scopus import Scopus
 
 
 def sources():
     clients = dict(arxiv=Arxiv, crossref=Crossref, openalex=OpenAlex,
-                   europepmc=EuropePMC, scopus=Scopus)
+                   europepmc=EuropePMC)
     try:
         start = date.fromisoformat(os.environ["DATE_FROM"])
         end = date.fromisoformat(os.environ["DATE_TO"])

@@ -32,5 +32,8 @@ class FulltextTests(unittest.TestCase):
             with patch.object(client, "download", side_effect=[ValueError(), doc.tobytes()]) as download:
                 self.assertEqual(client.retrieve(paper), ("Evaluation", remote))
                 self.assertEqual(client.retrieve(paper), ("Evaluation", remote))
+                paper.pop("size")
+                paper.pop("retrieval")
+                self.assertEqual(client.retrieve(paper), ("Evaluation", ""))
                 self.assertEqual(download.call_count, 2)
                 resolve.assert_called_once_with(paper["doi"])

@@ -19,9 +19,6 @@ class Metadata:
         self.errors = []
 
     def fetch(self, name, source):
-        if name == "scopus" and not source.token:
-            self.errors.append(f"{name}: нет ключа")
-            return
         for query in self.keys:
             try:
                 for article in source.results(query):

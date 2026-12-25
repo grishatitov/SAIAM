@@ -15,7 +15,12 @@ python -m pip install -r requirements.txt
 #DEV=false
 python src/main.py
 #DEV=true
-python src/main.py [search, compile, cluster]
+python src/main.py search
+#or
+python src/main.py metadata 
+python src/main.py fulltext
+python src/main.py compile
+python src/main.py cluster
 ```
 
 ### Docker Compose
@@ -99,7 +104,7 @@ $$
 
 ## Публичные API и ключи
 
-Для включения источника укажите его HTTPS-адрес в `.env`. Для отключения оставьте адрес пустым, например `SCOPUS_URL=""`, или удалите строку с адресом. Ключ можно сохранить. Для поиска нужен хотя бы один активный источник.
+Для включения источника укажите его HTTPS-адрес в `.env`. Для отключения оставьте адрес пустым, например `OPENALEX_URL=""`, или удалите строку с адресом. Ключ можно сохранить. Для поиска нужен хотя бы один активный источник.
 
 | № | Источник | API | Получение ключа |
 |---|---|---|---|
@@ -107,7 +112,6 @@ $$
 | 2 | Crossref | [Works](https://api.crossref.org/works) | Не требуется |
 | 3 | OpenAlex | [Works](https://api.openalex.org/works) | Необязателен. Войти в [Settings → API key](https://openalex.org/settings/api-key) и нажать Copy. |
 | 4 | Europe PMC | [Search](https://www.ebi.ac.uk/europepmc/webservices/rest/search) | Не требуется |
-| 5 | Scopus | [Scopus Search](https://api.elsevier.com/content/search/scopus) | Обязателен. Войти в [Elsevier Developer Portal](https://dev.elsevier.com/apikey/manage) и выбрать Create API Key. Доступ зависит от прав организации. |
 
 ```dotenv
 ARXIV_URL="https://export.arxiv.org/api/query"
@@ -115,8 +119,6 @@ CROSSREF_URL="https://api.crossref.org/works"
 OPENALEX_URL="https://api.openalex.org/works"
 OPENALEX_KEY=""
 EUROPEPMC_URL="https://www.ebi.ac.uk/europepmc/webservices/rest/search"
-SCOPUS_URL="https://api.elsevier.com/content/search/scopus"
-SCOPUS_KEY=""
 ```
 
 ### Получение PDF через PubMed Central (PMC)
@@ -136,6 +138,6 @@ DATE_FROM=2024-02-15
 DATE_TO=2024-04-09
 ```
 
-Для arXiv используется дата подачи, для Europe PMC — дата первой публикации. Scopus получает запрос по годам. Парсер проверяет дату выпуска `prism:coverDate` в полученной порции записей. При узком периоде часть подходящих работ может остаться за пределами этой порции.
+Для arXiv используется дата подачи, для Europe PMC — дата первой публикации. При узком периоде часть подходящих работ может остаться за пределами полученной порции записей.
 
 Если источник вернул только год или месяц, парсер учитывает запись при полном вхождении этого года или месяца в период. Записи без даты пропускаются.
