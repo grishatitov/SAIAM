@@ -1,21 +1,118 @@
 {
   "object": {
-    "language": ["language models", "language model", "LLM", "LLMs"],
-    "multimodal": ["multimodal", "MLLM", "MLLMs", "vision language"],
-    "agent": ["agent", "agents", "agentic", "tool use"]
+    "llm": ["language models", "language model", "LLM", "LLMs", "text model", "text models", "translation model", "translation models", "neural machine translation", "machine translation"],
+    "mllm": ["multimodal", "MLLM", "MLLMs", "vision language", "vision-language model", "vision-language models"],
+    "agent": ["agent", "agents", "agentic", "tool use", "computer use"]
   },
   "judge": {
-    "human": ["human evaluation", "human preference", "annotators"],
-    "model": ["LLM as a judge", "LLM judge", "model based judge"],
-    "program": ["unit test", "unit tests", "exact match", "verifier"]
+    "human": ["human evaluation", "human preference", "annotators", "acceptability judgments", "raters"],
+    "model": ["LLM as a judge", "LLM judge", "model based judge", "validation question", "llm based scorer", "chatgpt score"],
+    "program": ["unit test", "unit tests", "exact match", "verifier", "excess risk", "top 1 accuracy", "ndcg", "scoring function", "classification accuracy", "structural integrity scoring", "ground truth labels", "flops"]
   },
   "metric": {
-    "correctness": {
-      "classification": ["accuracy", "F1", "precision", "recall"],
-      "execution": ["pass@k", "pass@1", "success rate", "resolve rate"]
+    "kind": {
+      "quantitative": [
+        "accuracy", "top-1 accuracy", "top 1 accuracy", "top-5 accuracy", "answer accuracy",
+        "F1", "F1 score", "macro F1", "weighted F1", "precision", "precision at k",
+        "recall", "exact match", "exact string match", "pass@k", "pass@1", "pass@10",
+        "pass@100", "success rate", "task success rate", "resolve rate", "resolution rate",
+        "completion rate", "pass rate", "solve rate", "resolved rate", "resolved instances",
+        "percentage of resolved", "win rate", "winrate", "Elo",
+        "Elo rating", "calibration", "expected calibration error", "Brier score",
+        "entropy", "semantic entropy", "predictive entropy", "attention entropy",
+        "surprisal", "correlation", "Kendall tau", "Spearman", "Pearson", "BLEU",
+        "ROUGE", "ROUGE-L", "ROUGE-1", "ROUGE-2", "BERTScore", "METEOR", "chrF",
+        "COMET", "BLEURT", "cosine similarity", "perplexity", "sequence log probability",
+        "AUC", "ROC AUC", "AUROC", "AUPRC", "MSE", "mean squared error", "MAE",
+        "mean absolute error", "NDCG", "hit rate", "Jaccard similarity", "ICC",
+        "intraclass correlation", "agreement", "kappa", "faithfulness",
+        "hallucination rate", "error rate", "failure rate", "false positive rate",
+        "false discovery rate", "coverage", "rubric score", "judge score",
+        "quality score", "factuality score", "human score", "task score",
+        "chatgpt score", "gpt metric", "misalignment score", "alignment rate",
+        "tie rate", "hedging rate", "medihall score", "probability score",
+        "net score", "semantic textual similarity", "factscore", "Likert",
+        "cost", "latency", "token usage", "time horizon", "GPU hours",
+        "FLOPs", "number of steps"
+      ],
+      "qualitative": [
+        "human evaluation", "human preference", "pairwise comparison", "Bradley-Terry",
+        "annotators", "rubric", "Likert", "qualitative analysis", "expert review",
+        "verdict", "pass or fail", "naturalness", "coherence", "engagingness",
+        "groundedness", "fluency", "informativeness", "helpfulness", "harmlessness",
+        "truthfulness", "factual consistency", "relevance"
+      ]
     },
-    "ranking": ["win rate", "Elo", "pairwise comparison", "Bradley Terry"],
-    "uncertainty": ["entropy", "calibration", "Brier score"]
+    "units": {
+      "percent": [
+        "accuracy", "top-1 accuracy", "top 1 accuracy", "top-5 accuracy", "answer accuracy",
+        "F1", "F1 score", "macro F1", "precision", "recall", "exact match",
+        "exact string match", "pass@k", "pass@1", "pass@10", "pass@100",
+        "success rate", "task success rate", "resolve rate", "resolution rate",
+        "completion rate", "pass rate", "solve rate", "resolved rate", "resolved instances",
+        "percentage of resolved", "win rate", "winrate",
+        "hallucination rate", "error rate", "failure rate", "false positive rate",
+        "false discovery rate", "FPR", "coverage", "alignment rate",
+        "hedging rate", "tie rate"
+      ],
+      "score": [
+        "Elo", "Elo rating", "BLEU", "ROUGE", "ROUGE-L", "ROUGE-1", "ROUGE-2",
+        "BERTScore", "METEOR", "chrF", "COMET", "BLEURT", "cosine similarity",
+        "correlation", "Kendall tau", "Spearman", "Pearson", "calibration",
+        "expected calibration error", "Brier score", "entropy", "semantic entropy",
+        "predictive entropy", "perplexity", "sequence log probability", "AUC",
+        "ROC AUC", "AUROC", "AUPRC", "MSE", "MAE", "NDCG", "hit rate",
+        "Jaccard similarity", "ICC", "intraclass correlation", "kappa", "agreement",
+        "rubric score", "judge score", "quality score", "factuality score",
+        "human score", "task score", "chatgpt score", "gpt metric",
+        "misalignment score", "medihall score", "probability score", "net score",
+        "semantic textual similarity", "factscore", "Likert", "faithfulness",
+        "pairwise comparison", "Bradley-Terry"
+      ],
+      "unit": [
+        "latency", "wall-clock time", "response time", "tokens per second",
+        "inference cost", "monetary cost", "computational cost", "api cost",
+        "cost per task", "token usage", "tokens per task", "GPU hours", "FLOPs",
+        "time horizon", "human time", "task completion time", "completion time",
+        "number of steps", "action steps", "trajectory length"
+      ]
+    },
+    "time": {
+      "static": [
+        "accuracy", "F1", "F1 score", "precision", "recall", "exact match", "pass@k",
+        "pass@1", "success rate", "resolved instances", "percentage of resolved",
+        "win rate", "Elo", "BLEU", "ROUGE", "BERTScore",
+        "METEOR", "chrF", "COMET", "BLEURT", "cosine similarity", "correlation",
+        "calibration", "entropy", "perplexity", "AUC", "AUROC", "MSE", "MAE",
+        "NDCG", "Jaccard similarity", "ICC", "agreement", "faithfulness",
+        "hallucination rate", "coverage", "rubric score", "judge score",
+        "quality score", "factuality score", "human score", "task score",
+        "chatgpt score", "misalignment score", "alignment rate", "hedging rate",
+        "tie rate", "medihall score", "probability score", "net score",
+        "semantic textual similarity", "factscore", "Likert", "error rate",
+        "failure rate", "false positive rate", "false discovery rate"
+      ],
+      "dynamic": [
+        "latency", "completion time", "wall-clock time", "time horizon", "human time",
+        "task completion time", "number of steps", "action steps", "trajectory length",
+        "over time", "temporal", "longitudinal", "drift", "adaptation", "evolving",
+        "time-varying", "per-step", "speedup", "throughput"
+      ]
+    },
+    "repeatability": {
+      "reproducible": [
+        "exact match", "unit test", "unit tests", "deterministic", "greedy decoding",
+        "fixed seed", "temperature 0", "verifier", "rule-based", "programmatic",
+        "reproducible", "reproducibility", "repeatable", "entropy", "surprisal",
+        "train a classifier"
+      ],
+      "non-reproducible": [
+        "human evaluation", "human preference", "LLM judge", "LLM as a judge",
+        "annotators", "sampling", "temperature", "variance", "standard deviation",
+        "confidence interval", "subjective", "non-deterministic", "stochastic",
+        "multiple runs", "rubric", "Likert", "pairwise comparison"
+      ]
+    }
   },
   "testsets": {
     "access": {
@@ -49,7 +146,19 @@
         "test and code is available", "benchmark and code is available", "dataset is publicly available",
         "datasets are publicly available", "data are publicly available", "data is publicly available",
         "evaluation data are available", "annotated data for public use", "we release a public version",
-        "open sourced and available for download", "public set", "public split", "public test split"
+        "open sourced and available for download", "public set", "public split", "public test split",
+        "bird and spider", "made publicly available",
+        "datasets accompanying the paper are available at", "we release",
+        "code and dataset are available at", "comprehensive set of benchmarks",
+        "available at https huggingface co", "existing sets of sentences",
+        "we release human annotated", "math test set", "swe bench dataset",
+        "2 294 issue pull request", "human curated subset of 500",
+        "swe bench verified multilingual", "available in https github com",
+        "code is available at", "we release our newly collected", "we release both",
+        "has been released", "publicly available implementations", "recently released",
+        "available at https www kaggle com", "fever benchmark", "topical chat",
+        "publicavailable", "available at https github com ibm",
+        "experiments in this paper are available at"
       ],
       "private": [
         "in house dataset", "not able to release this data",
@@ -61,7 +170,8 @@
         "hidden evaluation set", "hidden test labels", "private labels",
         "test labels are not released", "test labels are hidden", "test set is not publicly available",
         "not publicly available dataset", "non public datasets", "non public test set", "non public set", "non public split", "unreleased test set",
-        "restricted access dataset", "do not share the content of most tasks"
+        "restricted access dataset", "do not share the content of most tasks",
+        "multilingual blind test"
       ],
       "mixed": [
         "we release only questions", "release a curated subset",
@@ -73,15 +183,118 @@
         "public set and a private set", "release our questions while retaining answers",
         "open source a gold subset", "public subset and a private subset", "only a subset of the prompts will be released"
       ],
-      "unknown": []
+      "none": [
+        "no test set", "without a test set", "without test set",
+        "no test data", "without test data",
+        "does not use a test set", "do not use a test set",
+        "does not use test data", "do not use test data",
+        "no evaluation dataset", "no evaluation data",
+        "no test dataset", "without a test dataset",
+        "no benchmark dataset", "no dataset", "without a dataset",
+        "no test samples", "without test samples",
+        "no test examples", "without test examples",
+        "no ground truth data", "without ground truth data",
+        "does not use any test set", "does not use any dataset",
+        "no evaluation set", "without an evaluation set",
+        "we prove", "synthetic and real data",
+        "arena battles", "human votes",
+        "flops based learning curves", "existing open source re implementations",
+        "rewardbench 2 artifacts", "secondary analysis",
+        "model performance logs", "without requiring human task time annotations",
+        "human study"
+      ]
     },
     "type": {
-      "knowledge": ["world knowledge", "question answering", "general knowledge"],
-      "reasoning": ["mathematical reasoning", "word problems", "problem solving"],
+      "knowledge": ["world knowledge", "question answering", "general knowledge", "image classification"],
+      "reasoning": ["mathematical reasoning", "word problems", "problem solving", "time series forecasting"],
       "factuality": ["factuality", "hallucinations", "truthfulness", "grounding"],
       "context": ["long context", "multilingual", "retrieval"],
       "software": ["software engineering", "code generation", "repositories"],
-      "interactive": ["web browsing", "interactive environments", "web navigation"]
+      "interactive": ["web browsing", "interactive environments", "web navigation", "agent trajectories"]
+    },
+    "origin": {
+      "human": [
+        "human written", "human authored", "human created", "human generated",
+        "written by humans", "written by human", "authored by humans", "created by humans",
+        "curated by humans", "annotated by humans", "human annotators",
+        "crowdsourced", "crowd sourced", "expert written", "expert authored",
+        "manually created", "manually written", "manually annotated", "manually curated",
+        "hand crafted", "hand written",
+        "human annotated", "github issues", "human reading", "manually collected",
+        "qa datasets", "industry professionals", "human rater", "human verified",
+        "human annotation", "domain professionals", "swe bench verified", "imagenet",
+        "human preference judgments", "collected from humans"
+      ],
+      "synthetic": [
+        "synthetic", "synthetically generated", "synthetic data", "synthetic benchmark",
+        "synthetic test", "automatically generated", "auto generated", "llm generated",
+        "model generated", "machine generated", "gpt generated", "generated by llm",
+        "generated by language models", "self instruct", "templated", "template based",
+        "programmatically generated",
+        "generated by the model", "generated by gpt 4"
+      ]
+    },
+    "metadata": {
+      "present": [
+        "metadata", "meta data", "meta information", "category labels", "difficulty levels",
+        "difficulty labels", "ground truth labels", "subject labels", "topic labels",
+        "domain labels", "annotated dataset", "annotated corpus", "labeled dataset",
+        "with annotations", "with labels", "expert annotations", "gold labels",
+        "we provide annotations", "provides annotations", "include metadata",
+        "includes metadata", "provides metadata", "label", "github repositories",
+        "categories", "category", "difficulty", "tags", "ground truth", "annotations"
+      ],
+      "absent": [
+        "without metadata", "no metadata", "lacks metadata", "lack of metadata",
+        "missing metadata", "without annotations", "no annotations", "without labels",
+        "no labels", "unlabeled", "unlabelled", "not annotated", "without ground truth",
+        "no ground truth", "no category labels"
+      ]
+    },
+    "size": {
+      "small": [
+        "small scale", "small scale dataset", "small scale benchmark", "small scale test",
+        "small number of examples", "small number of questions", "small number of tasks",
+        "small number of instances", "small number of samples", "small number of problems",
+        "limited number of examples", "limited number of questions", "limited number of tasks",
+        "few examples", "few samples", "few questions", "few tasks",
+        "hundreds of examples", "hundreds of questions", "hundreds of tasks",
+        "hundreds of instances", "hundreds of samples", "hundreds of problems", "hundreds of items",
+        "dozens of examples", "dozens of questions", "dozens of tasks", "dozens of problems",
+        "fewer than 1 000", "fewer than 1000", "less than 1 000", "less than 1000",
+        "under 1 000", "under 1000", "up to 1 000", "up to 1000", "at most 1 000", "at most 1000",
+        "323 examples", "100 questions", "217 conversations", "500 instances",
+        "hundreds of", "dozens of", "hand crafted", "hand-crafted", "small number",
+        "limited number", "a handful", "handwritten", "hand-written",
+        "500 queries", "282 items", "72 examples", "100 samples", "363 instances",
+        "300 issues", "220 tasks", "300 examples", "201 tasks", "150 questions",
+        "1000 examples", "two benchmarks", "100 test cases", "300 tasks",
+        "490 questions", "16 datasets", "860 public examples", "5 subsets"
+      ],
+      "medium": [
+        "thousands of examples", "thousands of questions", "thousands of tasks",
+        "thousands of instances", "thousands of samples", "thousands of problems",
+        "thousands of items", "thousands of prompts", "thousands of test",
+        "a few thousand", "several thousand", "few thousand", "thousand examples",
+        "thousand questions", "thousand tasks", "thousand samples", "thousand instances",
+        "medium sized", "medium scale", "medium sized dataset", "medium sized benchmark",
+        "between 1 000 and 10 000", "from 1 000 to 10 000", "1 000 to 10 000",
+        "1 500 questions", "1k samples", "2 000 test cases", "4k samples", "1800 samples",
+        "thousands of", "several thousand", "a few thousand",
+        "10k items", "1 362 responses", "2 500 samples", "6 609 pairs"
+      ],
+      "large": [
+        "tens of thousands", "hundreds of thousands", "millions of examples",
+        "millions of questions", "millions of tasks", "millions of instances", "millions of samples",
+        "million examples", "million questions", "million tasks", "million samples",
+        "more than 10 000", "more than 10000", "over 10 000", "over 10000",
+        "at least 10 000", "at least 10000", "exceeding 10 000", "exceeding 10000",
+        "large scale benchmark", "large scale test set", "large scale evaluation",
+        "large scale collection", "large scale corpus", "large scale multitask",
+        "large benchmark", "large test set",
+        "tens of thousands", "millions of", "hundreds of thousands",
+        "11 5k questions"
+      ]
     }
   },
   "reproducibility": {
@@ -89,8 +302,7 @@
       "we propose", "we introduce", "we present", "we describe", "we define",
       "we formulate", "we formalize", "we specify", "we detail", "we outline",
       "we explain", "we develop", "we design", "we construct", "we build",
-      "we implement", "method", "algorithm", "framework", "protocol",
-      "procedure", "pseudocode", "pseudo-code", "evaluation protocol", "metric",
+      "we implement", "pseudocode", "pseudo-code", "evaluation protocol",
       "evaluation methodology", "experimental setup", "we evaluate", "we assess",
       "we measure", "we define the task", "we describe the task",
       "we provide a detailed description", "we provide the details",
@@ -110,18 +322,7 @@
       "we open-source our code", "we open source our code", "code is released",
       "code will be released", "we will release the code", "available at github",
       "available on github", "anonymous github repository",
-      "code and data are available", "code and data publicly available",
-      "code and data available at", "we release code and data",
-      "we release the code and data", "we release our code and data",
-      "code and data are publicly available", "we release both code and data",
-      "dataset and code are publicly available",
-      "datasets and code are publicly available", "data and code are available",
-      "data and code publicly available", "data and code available at",
-      "code and dataset are available", "benchmark code and full results available",
-      "dataset and evaluation code are publicly available",
-      "datasets source code and models publicly available", "test and code is available",
-      "benchmark and code is available", "repository also contains the prompts",
-      "dataset code https", "requires gpu", "requires a gpu", "gpu is required",
+      "requires gpu", "requires a gpu", "gpu is required",
       "requires special hardware", "hardware specifications", "hardware requirements",
       "software dependencies", "software requirements", "computational resources",
       "computational cost", "computationally expensive", "high computational cost",
@@ -147,18 +348,13 @@
       "we release the benchmark dataset", "we make our data publicly available",
       "we make the dataset publicly available", "available at huggingface",
       "dataset is publicly available", "datasets are publicly available",
-      "data are publicly available", "dataset and code are publicly available",
-      "datasets and code are publicly available", "data and code are available",
-      "data and code publicly available", "data and code available at",
-      "we release the dataset and code", "we release data and code",
-      "code and dataset are available", "public benchmark dataset",
+      "data are publicly available", "public benchmark dataset",
       "publicly available benchmark", "public evaluation set", "public evaluation data",
       "public benchmark datasets", "publicly available benchmarks",
       "open source benchmark datasets", "publicly released dataset",
       "we release a set of benchmark tasks", "evaluation set we release",
       "task data is available", "dataset is available at", "datasets are available at",
-      "dataset can be found at", "test and code is available",
-      "benchmark and code is available", "evaluation data are available",
+      "dataset can be found at", "evaluation data are available",
       "annotated data for public use", "we release a public version",
       "open sourced and available for download", "public set", "public split",
       "public test split", "public test set", "public test sets",
